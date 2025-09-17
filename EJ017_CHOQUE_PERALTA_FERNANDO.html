@@ -1,0 +1,37 @@
+<html>
+    <head>
+        <!-- Encabezado vacío, aquí iría título o estilos -->
+    </head>
+    <body>
+        <!-- Formulario que enviará datos al archivo inicio.php -->
+        <form action="inicio.php">
+            <!-- Título principal del formulario -->
+            <label for="titulo">Registro Personal</label>
+            <fieldset>
+                <!-- Agrupa todos los campos de registro -->
+                <label for="">Llenar Datos</label>
+                <br>
+                <!-- Campo para nombre obligatorio -->
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" id="nombre" required>
+                <br>
+                <!-- Campo para apellidos opcionales -->
+                <label for="apellido">Apellidos</label>
+                <input type="text" name="apellido" id="apellido">
+                <br>
+                <!-- Campo numérico para edad -->
+                <label for="edad">Edad</label>
+                <input type="number" name="edad" id="edad">
+                <br>
+                <!-- Campo de texto para género -->
+                <label for="genero">Genero</label>
+                <input type="text" name="genero" id="genero">
+                <br><br>
+                <!-- Botón para enviar y registrar los datos -->
+                <label for="submit">Registrar Datos</label>
+                <input type="submit" name="submit" id="submit" value="Registrar">
+            </fieldset>
+        </form>
+    </body>
+</html>
+

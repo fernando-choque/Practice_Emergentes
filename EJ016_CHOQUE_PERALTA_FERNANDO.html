@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <!-- Encabezado vacío, aquí iría título o metadatos -->
+    </head>
+    <body>
+        <!-- Formulario que envía datos a inicio.php -->
+        <form action="inicio.php">
+            <!-- Etiqueta principal del formulario -->
+            <label for="titulo">DATOS DE LA MASCOTA</label>
+            <fieldset>
+                <!-- Agrupa campos relacionados -->
+                <label for="llenar_datos">Llenar los datos:</label>
+                <br>
+                <!-- Campo de texto para nombre de mascota -->
+                <label for="nombre">Nombre mascota</label>
+                <input type="text" name="nombre" id="nombre" required>
+                
+                <!-- Campo numérico para edad -->
+                <label for="edad">Edad</label>
+                <input type="number" name="edad" id="edad" required>
+                
+                <!-- Campo de texto para raza -->
+                <label for="raza">Raza</label>
+                <input type="text" name="raza" id="raza" required>
+                
+                <!-- Campo de texto para color -->
+                <label for="color">Color</label>
+                <input type="text" name="color" id="color" required>
+                
+                <!-- Campo numérico para peso -->
+                <label for="peso">Peso</label>
+                <input type="number" name="peso" id="peso">
+                
+                <br><br>
+                <!-- Botón de envío -->
+                <label for="submit">Enviar datos</label>
+                <input type="submit" id="submit" value="Enviar">
+            </fieldset>
+        </form>
+    </body>
+</html>
